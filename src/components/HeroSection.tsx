@@ -144,8 +144,11 @@ export default function HeroSection() {
           and enterprise AI systems for Apple and Verizon/NVIDIA.
         </p>
         <p>
-          My team won our school&apos;s venture capital competition (VCIC) and goes to the European
-          finals in London in February 2027. I&apos;m also building{' '}
+          I operate at the intersection of{' '}
+          <strong>product strategy, go-to-market commercialization, and technical due diligence</strong>
+          —turning complex, regulated systems into high-converting products.
+          Currently, my team won our school&apos;s venture capital competition (VCIC) and goes to the
+          European finals in London in February 2027. I&apos;m also building{' '}
           <span className="relative inline-block group/tooltip">
             <a
               href="https://verifyskn.vercel.app"
