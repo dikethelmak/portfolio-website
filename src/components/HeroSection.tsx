@@ -55,10 +55,42 @@ function TypewriterHeading() {
 }
 
 const stats = [
-  { value: '$9B+', label: 'transactions shipped' },
-  { value: '$800K', label: 'vendor costs saved' },
-  { value: '50%', label: 'faster test creation' },
+  {
+    value: '$9B+',
+    label: 'GTV across 14 markets',
+    tooltip: 'Gross transaction value processed across 14 African markets at Chipper Cash',
+  },
+  {
+    value: '$800K+',
+    label: 'Annual AI KYC savings',
+    tooltip: 'Replaced a $800K/yr third-party KYC vendor with an in-house AI verification system',
+  },
+  {
+    value: '5\u00d7',
+    label: 'KYC conversion lift',
+    tooltip: 'KYC completion rate improved from ~9% to ~45% after redesign',
+  },
+  {
+    value: '50%',
+    label: 'Faster R&D test setup',
+    tooltip: 'Battery test creation time cut in half for 80+ Apple R&D engineers',
+  },
 ]
+
+function StatCard({ value, label, tooltip }: { value: string; label: string; tooltip: string }) {
+  return (
+    <div className="relative group flex flex-col gap-0.5">
+      <span className="text-xl font-[SailecBold] text-bright leading-tight">{value}</span>
+      <span className="text-[11px] uppercase tracking-[0.12em] text-muted">{label}</span>
+      <span
+        className="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2.5 w-56 rounded-xl px-3.5 py-2.5 text-[12px] leading-relaxed text-text/90 opacity-0 group-hover:opacity-100 transition-opacity duration-200 shadow-xl z-10 text-center"
+        style={{ background: 'rgba(13,37,53,0.97)', border: '1px solid rgba(255,255,255,0.08)' }}
+      >
+        {tooltip}
+      </span>
+    </div>
+  )
+}
 
 export default function HeroSection() {
   return (
@@ -73,7 +105,7 @@ export default function HeroSection() {
       >
         <span className="w-1.5 h-1.5 rounded-full bg-accent animate-pulse shrink-0" />
         <span className="text-[11px] uppercase tracking-[0.14em] text-accent font-[SailecBold]">
-          Open to senior roles · Relocating to UK/Europe
+          MBA Candidate (AMBS) · Manchester / London · Summer 2027
         </span>
       </motion.div>
 
@@ -97,7 +129,7 @@ export default function HeroSection() {
           I&apos;m{' '}
           <span className="relative inline-block group/thelma">
             <span className="text-accent cursor-default transition-colors duration-200">
-              Thelma
+              Thelma Dike
             </span>
             <span className="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-3 w-[100px] opacity-0 group-hover/thelma:opacity-100 transition-opacity duration-200 z-10">
               <img
@@ -107,32 +139,17 @@ export default function HeroSection() {
               />
             </span>
           </span>
-          , a product designer with 8 years of experience. I specialise in
-          complex, regulated systems that help expert users move fast without breaking things.
+          {' '}— an MBA Candidate at Alliance Manchester Business School (50% Bee Scholarship)
+          with 8+ years scaling financial infrastructure ($9B+ GTV across 14 African markets)
+          and enterprise AI systems for Apple and Verizon/NVIDIA.
         </p>
         <p>
-          I&apos;ve shipped RBAC and multi-tenancy controls for air-gapped 5G infrastructure,
-          ML trust UX for Apple&apos;s battery R&amp;D, and financial tooling processing $9B+
-          across 4 African markets.
-        </p>
-        <p>
-          Outside my role at{' '}
-          <span className="relative inline-block group/chipper">
-            <a
-              href="https://chippercash.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-accent hover:text-bright transition-colors underline underline-offset-2"
-            >
-              ChipperCash
-            </a>
-            <span className="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2.5 w-64 rounded-xl px-3.5 py-2.5 text-[12px] leading-relaxed text-text/90 opacity-0 group-hover/chipper:opacity-100 transition-opacity duration-200 shadow-xl z-10"
-              style={{ background: 'rgba(13,37,53,0.97)', border: '1px solid rgba(255,255,255,0.08)' }}
-            >
-              Pan-African payments infrastructure — I led B2B API, merchant tooling, and onboarding optimisation UX processing $9B+ across 4 African markets.
-            </span>
-          </span>
-          , I&apos;m building{' '}
+          I operate at the intersection of{' '}
+          <strong>product strategy, go-to-market commercialization, and technical due diligence</strong>
+          —turning complex, regulated systems into high-converting products.
+          Currently competing as a{' '}
+          <strong>VCIC European Finalist (London, Feb 2027)</strong>
+          {' '}and building{' '}
           <span className="relative inline-block group/tooltip">
             <a
               href="https://verifyskn.vercel.app"
@@ -148,8 +165,7 @@ export default function HeroSection() {
               An AI-powered skincare authentication app — designed and coded by me, using Claude Code and a Next.js/Supabase stack.
             </span>
           </span>
-          {' '}— independently taking a product from idea to working system across design,
-          code, and architecture.
+          {' '}end-to-end with Next.js, Supabase, and Claude Code.
         </p>
       </motion.div>
 
@@ -158,13 +174,10 @@ export default function HeroSection() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.5, delay: 0.32 }}
-        className="flex items-center gap-8 mb-10"
+        className="flex flex-wrap items-start gap-8 mb-10"
       >
         {stats.map((s) => (
-          <div key={s.label} className="flex flex-col gap-0.5">
-            <span className="text-xl font-[SailecBold] text-bright leading-tight">{s.value}</span>
-            <span className="text-[11px] uppercase tracking-[0.12em] text-muted">{s.label}</span>
-          </div>
+          <StatCard key={s.label} value={s.value} label={s.label} tooltip={s.tooltip} />
         ))}
       </motion.div>
 

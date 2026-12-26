@@ -18,7 +18,7 @@ function Label({ children }: { children: React.ReactNode }) {
 
 function SectionTitle({ children }: { children: React.ReactNode }) {
   return (
-    <div className="mb-8 pt-20">
+    <div className="mb-8 pt-10">
       <h2 className="text-[13px] uppercase tracking-[0.16em] text-muted font-[SailecBold]">
         {children}
       </h2>

@@ -7,8 +7,8 @@ import { usePathname } from 'next/navigation'
 import { AnimatePresence, motion } from 'framer-motion'
 
 const caseStudies = [
-  { href: '/work/verizon', label: 'Verizon · Ceres' },
   { href: '/work/chipper-cash', label: 'Chipper Cash' },
+  { href: '/work/verizon', label: 'Verizon · Ceres' },
   { href: '/work/apple-battery', label: 'Apple · Battery R&D' },
   { href: '/work/softcom', label: 'Softcom' },
 ]

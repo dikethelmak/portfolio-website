@@ -6,9 +6,9 @@ import CustomCursor from '@/components/CustomCursor'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Thelma Dike | Designer, Builder, Operator',
+  title: 'Thelma Dike | MBA Candidate (AMBS) · Fintech & AI Product & GTM',
   description:
-    'Thelma Dike — Senior Product Designer with 8 years of experience. Design Leader, Operator, Builder. Portfolio of work across FinTech, HealthTech, and enterprise tools.',
+    'Thelma Dike — MBA Candidate at Alliance Manchester Business School with 8+ years scaling financial infrastructure ($9B+ GTV across 14 African markets) and enterprise AI systems for Apple and Verizon/NVIDIA.',
   icons: { icon: '/assets/favicon.svg' },
 }
 

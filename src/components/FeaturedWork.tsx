@@ -5,6 +5,15 @@ import { motion } from 'framer-motion'
 
 const projects = [
   {
+    href: '/work/chipper-cash',
+    label: 'Chipper Cash',
+    type: 'Fintech · B2B API',
+    year: '2022–2026',
+    title: 'Pan-African Payments Infrastructure',
+    outcome: '$9B+ GTV · 9%\u219245% KYC Lift · $800K+ AI Savings',
+    image: '/assets/ChipperCash Cover.png',
+  },
+  {
     href: '/work/verizon',
     label: 'Verizon · Ceres',
     type: 'AI Infrastructure · 5G',
@@ -12,15 +21,6 @@ const projects = [
     title: 'AI Deployment Platform for Private 5G',
     outcome: 'Featured at GTC & NAB 2025',
     image: '/assets/verizon.png',
-  },
-  {
-    href: '/work/chipper-cash',
-    label: 'Chipper Cash',
-    type: 'Fintech · B2B API',
-    year: '2022–Now',
-    title: 'Pan-African Payments Infrastructure',
-    outcome: '$9B+ in API-Driven Transactions',
-    image: '/assets/ChipperCash Cover.png',
   },
   {
     href: '/work/apple-battery',
@@ -33,11 +33,11 @@ const projects = [
   },
   {
     href: '/work/softcom',
-    label: 'Softcom',
+    label: 'Softcom (Useforms)',
     type: 'Data Platform · B2B',
-    year: '2018–2020',
-    title: 'Field Data Collection at Scale',
-    outcome: '500,000+ Lives Impacted',
+    year: '2018–2021',
+    title: '$1.8M Enterprise Revenue · Services-to-SaaS (MTN & CBN)',
+    outcome: '2,450+ Sign-ups · MTN Nigeria (36 States) · Central Bank of Nigeria',
     image: '/assets/useformsmain.png',
   },
 ]

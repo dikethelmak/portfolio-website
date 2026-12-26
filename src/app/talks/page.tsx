@@ -2,9 +2,9 @@ import type { Metadata } from 'next'
 import TalksContent from '@/components/TalksContent'
 
 export const metadata: Metadata = {
-  title: 'Talks & Writing — Thelma Dike',
+  title: 'Talks, Speaker Kit & Writing — Thelma Dike',
   description:
-    'Speaking engagements and long-form writing by Thelma Dike on design, AI, and product craft.',
+    'Speaking engagements, speaker bios, and long-form writing by Thelma Dike on fintech, AI systems, product strategy, and go-to-market.',
 }
 
 export default function TalksPage() {
