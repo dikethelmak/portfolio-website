@@ -112,8 +112,8 @@ export default function ChipperCashPage() {
             partnership.
           </p>
           <p>
-            <strong>New product:</strong> took payment links from business case to launch, giving
-            small businesses another way to get paid.
+            <strong>New product:</strong> took payment links and USD Virtual accounts from
+            business case to launch, giving freelancers and small businesses more ways to get paid.
           </p>
         </div>
       </div>
