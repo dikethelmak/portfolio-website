@@ -120,8 +120,10 @@ export default function VerizonPage() {
             was less likely to take a broadcast off air.
           </p>
           <p>
-            <strong>Ready to show:</strong> presented at NVIDIA GTC 2025 and demoed live at NAB
-            2025 with Haivision and FanDuel.
+            <strong>Ready to show:</strong> part of Verizon&apos;s Private 5G and AI work, presented at{' '}
+            <a href="https://www.nvidia.com/en-us/on-demand/session/gtc25-s72513/" target="_blank" rel="noopener noreferrer" className="text-text hover:text-bright transition-colors underline underline-offset-2">NVIDIA GTC 2025</a>, demoed live at{' '}
+            <a href="https://www.verizon.com/about/news/verizon-business-private-5g-ai-solution-nab-2025" target="_blank" rel="noopener noreferrer" className="text-text hover:text-bright transition-colors underline underline-offset-2">NAB 2025</a> with Haivision and FanDuel, and covered in an{' '}
+            <a href="https://www.nvidia.com/en-us/case-studies/verizon-private-5g-network-with-enterprise-ai-for-live-media/" target="_blank" rel="noopener noreferrer" className="text-text hover:text-bright transition-colors underline underline-offset-2">NVIDIA case study</a>.
           </p>
         </div>
       </div>
