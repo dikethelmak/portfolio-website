@@ -144,12 +144,8 @@ export default function HeroSection() {
           and enterprise AI systems for Apple and Verizon/NVIDIA.
         </p>
         <p>
-          I operate at the intersection of{' '}
-          <strong>product strategy, go-to-market commercialization, and technical due diligence</strong>
-          —turning complex, regulated systems into high-converting products.
-          Currently competing as a{' '}
-          <strong>VCIC European Finalist (London, Feb 2027)</strong>
-          {' '}and building{' '}
+          My team won our school&apos;s venture capital competition (VCIC) and goes to the European
+          finals in London in February 2027. I&apos;m also building{' '}
           <span className="relative inline-block group/tooltip">
             <a
               href="https://verifyskn.vercel.app"
@@ -165,11 +161,13 @@ export default function HeroSection() {
               An AI-powered skincare authentication app — designed and coded by me, using Claude Code and a Next.js/Supabase stack.
             </span>
           </span>
-          {' '}end-to-end with Next.js, Supabase, and Claude Code.
+          , an AI app that helps people check whether skincare products are genuine, using Next.js,
+          Supabase and Claude Code.
         </p>
         <p>
-          I also serve as Social Enterprise Partner at{' '}
-          <a href="https://www.waverok.com/" target="_blank" rel="noopener noreferrer" className="text-accent hover:text-bright transition-colors underline underline-offset-2">Waverok</a>, where I design AI curricula and mentor secondary school students in Nigeria to build practical AI literacy early.
+          I&apos;m the social enterprise partner at{' '}
+          <a href="https://www.waverok.com/" target="_blank" rel="noopener noreferrer" className="text-accent hover:text-bright transition-colors underline underline-offset-2">Waverok</a>{' '}
+          too, where I teach secondary school students in Nigeria how to use AI in practical ways.
         </p>
       </motion.div>
 
