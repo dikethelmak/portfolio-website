@@ -167,6 +167,10 @@ export default function HeroSection() {
           </span>
           {' '}end-to-end with Next.js, Supabase, and Claude Code.
         </p>
+        <p>
+          I also serve as Social Enterprise Partner at{' '}
+          <a href="https://www.waverok.com/" target="_blank" rel="noopener noreferrer" className="text-accent hover:text-bright transition-colors underline underline-offset-2">Waverok</a>, where I design AI curricula and mentor secondary school students in Nigeria to build practical AI literacy early.
+        </p>
       </motion.div>
 
       {/* Stats */}
