@@ -105,14 +105,18 @@ export default function ChipperCashPage() {
           </p>
           <p>
             <strong>More customers, lower cost:</strong> raised onboarding conversion from about
-            9% to 45%, and contributed to more than $800K in yearly vendor savings.
+            9% to 45%, and contributed to more than{' '}
+            <a href="https://chippercash.com/blog/watch-the-chipper-ai-day-virtual-showcase" target="_blank" rel="noopener noreferrer" className="text-text hover:text-bright transition-colors underline underline-offset-2">$800K in yearly vendor savings</a>.
           </p>
           <p>
-            <strong>New market:</strong> helped launch in Zambia, alongside a Western Union
+            <strong>New market:</strong> helped{' '}
+            <a href="https://chippercash.com/blog/western-union-zoona-and-chipper-cash-launch-international-money-transfer-services" target="_blank" rel="noopener noreferrer" className="text-text hover:text-bright transition-colors underline underline-offset-2">launch in Zambia</a>, alongside a Western Union
             partnership.
           </p>
           <p>
-            <strong>New product:</strong> took payment links and USD Virtual accounts from
+            <strong>New product:</strong> took{' '}
+            <a href="https://chippercash.com/blog/introducing-chipper-cash-payment-links-a-seamless-way-to-receive-money" target="_blank" rel="noopener noreferrer" className="text-text hover:text-bright transition-colors underline underline-offset-2">payment links</a> and{' '}
+            <a href="https://chippercash.com/blog/chipper-introduces-usd-account-open-instantly-get-paid-in-dollars-directly" target="_blank" rel="noopener noreferrer" className="text-text hover:text-bright transition-colors underline underline-offset-2">USD Virtual accounts</a> from
             business case to launch, giving freelancers and small businesses more ways to get paid.
           </p>
         </div>
