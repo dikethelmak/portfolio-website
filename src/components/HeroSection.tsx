@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react'
 import { motion } from 'framer-motion'
 
-const words = ['Designer.', 'Builder.', 'Operator.']
+const words = ['Designer.', 'Product leader.', 'Builder.']
 
 const TYPE_SPEED = 80
 const ERASE_SPEED = 45
